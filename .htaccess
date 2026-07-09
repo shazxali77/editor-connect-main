@@ -1,0 +1,14 @@
+# ============================================================
+# EditorConnect .htaccess — Root Security
+# ============================================================
+
+# Prevent directory listing
+Options -Indexes
+
+# PHP error handling (enable in dev, disable in prod)
+# php_flag display_errors On
+
+# Force HTTPS (uncomment in production)
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

@@ -1,0 +1,25 @@
+﻿# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PHPStorm
+.idea/
+
+# Composer
+/vendor/
+
+# Environment
+.env
+
+# Uploads and runtime files
+uploads/
+setup.lock
+
+# PHPStorm caches
+*.iml
+
+# Optional
+composer.lock
